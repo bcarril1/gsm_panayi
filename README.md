@@ -1,4 +1,4 @@
-# # Galois splitting models via Panayi's algorithm
+# Galois splitting models via Panayi's algorithm
 
 Code accompanying my paper **[Finding Galois splitting models to compute local invariants](https://doi.org/10.1016/j.jnt.2024.02.010)**,
 *Journal of Number Theory* 261 (2024), 241–251. Free version on [arXiv](https://arxiv.org/abs/2305.00357).
@@ -12,7 +12,11 @@ contributing data to the Jones–Roberts database of local fields (now part of t
 It introduces a technique combining generic polynomials with Panayi's p-adic root-finding algorithm.
 
 ## Contents
-Scripts and plots used in the search for Galois splitting models.
+Written in [PARI/GP](https://pari.math.u-bordeaux.fr/) (GitHub labels `.gp` files as Gnuplot by mistake).
+
+- `panayi.gp`: implementation of Panayi's p-adic root-finding algorithm
+- `C3_example.gp`, `D5_example.gp`: worked examples from the paper
+- `.gpalias`, `.magma`: helper definitions and settings
 
 ## Citation
 Carrillo, B. (2024). Finding Galois splitting models to compute local invariants.
